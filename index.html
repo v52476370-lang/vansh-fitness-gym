@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vansh Fitness Club</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero{
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:70px;
+color:#ffcc00;
+text-shadow:0 0 20px #ffcc00;
+animation:glow 2s infinite alternate;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ffcc00;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+transition:.5s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #ffcc00;
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+font-size:45px;
+color:#ffcc00;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1a1a1a;
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.5s;
+animation:up 1.5s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #ffcc00;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.price{
+text-align:center;
+font-size:50px;
+color:#ffcc00;
+font-weight:bold;
+animation:glow 2s infinite alternate;
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #ffcc00;
+}
+to{
+text-shadow:0 0 30px #ffcc00;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+@keyframes up{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="hero">
+<h1>VANSH FITNESS CLUB</h1>
+<p>Transform Your Body • Build Strength • Stay Healthy</p>
+<a href="#membership" class="btn">Join Now</a>
+</div>
+</header>
+
+<section>
+<h2>Why Choose Vansh Fitness Club?</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500">
+<h3>Modern Equipment</h3>
+<p>Latest machines for strength and cardio workouts.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500">
+<h3>Personal Trainer</h3>
+<p>Expert trainers to guide your fitness journey.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=500">
+<h3>AC Gym</h3>
+<p>Fully Air Conditioned gym for comfortable workouts.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Benefits</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💪 Muscle Gain</h3>
+<p>Increase strength and build a powerful physique.</p>
+</div>
+
+<div class="card">
+<h3>❤️ Better Health</h3>
+<p>Improve stamina and overall fitness.</p>
+</div>
+
+<div class="card">
+<h3>⚡ More Energy</h3>
+<p>Stay active and energetic every day.</p>
+</div>
+
+<div class="card">
+<h3>🔥 Weight Loss</h3>
+<p>Burn fat and achieve your dream body.</p>
+</div>
+
+</div>
+</section>
+
+<section id="membership">
+<h2>Membership Plan</h2>
+
+<div class="price">
+₹700 / Month
+</div>
+
+<br><br>
+
+<div class="cards">
+
+<div class="card">
+<h3>✅ AC Facility</h3>
+</div>
+
+<div class="card">
+<h3>✅ Personal Trainer</h3>
+</div>
+
+<div class="card">
+<h3>✅ Modern Equipment</h3>
+</div>
+
+<div class="card">
+<h3>✅ Friendly Environment</h3>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<h3>Vansh Fitness Club</h3>
+<p>Strong Body • Healthy Life</p>
+</footer>
+
+</body>
+</html>
